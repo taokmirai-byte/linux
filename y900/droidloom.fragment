@@ -69,7 +69,7 @@ CONFIG_BPF_SYSCALL=y
 CONFIG_CGROUP_BPF=y
 
 # Board-specific: built-in root bootstrap, microSD, input and bounded s2idle.
-CONFIG_INITRAMFS_FORCE=y
+# CONFIG_INITRAMFS_FORCE=y
 CONFIG_OF_OVERLAY=y
 CONFIG_INPUT_UINPUT=m
 CONFIG_EXFAT_FS=m
