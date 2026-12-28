@@ -20,6 +20,12 @@ scripts/config --file .config \
 	--disable IWLWIFI --disable IWLMVM --disable SND_HDA --disable SND_HDA_INTEL \
 	--disable XFS_FS --disable MEDIA_USB_SUPPORT
 ARCH=arm64 scripts/kconfig/merge_config.sh -m .config y900/omarchy.fragment
+scripts/config --file .config \
+	--enable BTRFS_FS \
+	--enable BLK_DEV_INITRD \
+	--enable IKCONFIG \
+	--disable INITRAMFS_FORCE \
+	--set-str INITRAMFS_SOURCE ""
 make ARCH=arm64 LLVM=1 LOCALVERSION="$LOCALVERSION" olddefconfig
 
 while IFS= read -r req; do
