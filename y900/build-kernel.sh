@@ -25,7 +25,14 @@ scripts/config --file .config \
 	--enable BLK_DEV_INITRD \
 	--enable IKCONFIG \
 	--disable INITRAMFS_FORCE \
-	--set-str INITRAMFS_SOURCE ""
+	--set-str INITRAMFS_SOURCE "" \
+	--disable CMDLINE_FORCE \
+	--enable BLK_DEV_SD \
+	--enable SCSI_UFSHCD \
+	--enable SCSI_UFSHCD_PLATFORM \
+	--enable SCSI_UFS_QCOM \
+	--enable PHY_QCOM_QMP_UFS \
+	--enable QCOM_INLINE_CRYPTO_ENGINE
 make ARCH=arm64 LLVM=1 LOCALVERSION="$LOCALVERSION" olddefconfig
 
 while IFS= read -r req; do
