@@ -29,7 +29,6 @@ static int __init y900_acm_merge_fdt(const void *firmware, const void *board,
 {
  static const char * const chosen_properties[] = {
   "bootargs", "kaslr-seed", "rng-seed", "linux,usable-memory-range",
-  "linux,initrd-start", "linux,initrd-end",
 "linux,uefi-system-table", "linux,uefi-mmap-start", "linux,uefi-mmap-size",
 "linux,uefi-mmap-desc-size", "linux,uefi-mmap-desc-ver",
  };
