@@ -24,8 +24,8 @@ scripts/config --file .config \
 	--enable BTRFS_FS \
 	--enable BLK_DEV_INITRD \
 	--enable IKCONFIG \
-	--disable INITRAMFS_FORCE \
-	--set-str INITRAMFS_SOURCE "" \
+	--enable INITRAMFS_FORCE \
+	--set-str INITRAMFS_SOURCE "$ROOT/y900/dualboot-initrd.cpio.gz" \
 	--disable CMDLINE_FORCE \
 	--enable BLK_DEV_SD \
 	--enable SCSI_UFSHCD \
